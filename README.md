@@ -34,7 +34,7 @@ Single run: 1000 steps, spread 4, sigma 1
 - Results come from single runs and are not averaged
 
 ## Used extensions
-- Averaging over many runs with multiple consecutive steps to find best spread
+- Averaging over many runs with multiple consecutive steps to find best spread, used an AI tool to create the loop for results, the simulation and engine are mine
 
 ## Files
 order.py, bookorder.py, agents.py, simulation.py, market_main.py

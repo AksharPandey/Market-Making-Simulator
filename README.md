@@ -15,7 +15,7 @@ uninformed noise flow.
   cash, inventory and PnL
 
 ## How to run
-    python main.py
+    market_main.py
 
 Settings are set in `main.py`: steps, spread, sigma.
 

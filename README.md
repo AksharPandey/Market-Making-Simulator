@@ -33,9 +33,8 @@ Single run: 1000 steps, spread 4, sigma 1
 - Market maker does not manage inventory
 - Results come from single runs and are not averaged
 
-## Possible extensions
-- Informed traders, inventory skewing, averaging over many runs
-  to compare spread widths
+## Used extensions
+- Averaging over many runs with multiple consecutive steps to find best spread
 
 ## Files
 order.py, bookorder.py, agents.py, simulation.py, market_main.py
